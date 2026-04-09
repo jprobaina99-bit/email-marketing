@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zelador Web – A solução que todo síndico precisa conhecer</title>
+</head>
+<body style="margin:0; padding:0; background:#f2f2f2; font-family: Arial, sans-serif;">
+
+  <div style="max-width:620px; margin:32px auto; background:#ffffff; border-radius:10px; overflow:hidden; border:1px solid #ddd;">
+
+    <!-- HEADER -->
+    <div style="background:#F05A22; padding:24px 32px; display:flex; align-items:center; justify-content:space-between;">
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div style="background:#ffffff; border-radius:12px; width:48px; height:48px; display:flex; align-items:center; justify-content:center;">
+          <svg viewBox="0 0 40 40" width="32" height="32" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="8" fill="#F05A22"/>
+            <text x="20" y="27" font-size="22" font-weight="900" fill="#fff" text-anchor="middle" font-family="Arial">Z</text>
+          </svg>
+        </div>
+        <div>
+          <div style="font-size:22px; font-weight:900; color:#ffffff; letter-spacing:0.5px;">Zelador <span style="font-weight:400;">Web</span></div>
+          <div style="font-size:11px; color:#ffd5c2; letter-spacing:0.5px;">zeladorweb.com.br</div>
+        </div>
+      </div>
+      <div style="font-size:12px; color:#fff3ee; text-align:right; line-height:1.5;">Encontre Fornecedores<br>com Facilidade</div>
+    </div>
+
+    <!-- HERO -->
+    <div style="background:linear-gradient(135deg, #F05A22 0%, #f47d50 100%); padding:36px 32px 40px;">
+      <div style="font-size:26px; font-weight:900; color:#ffffff; line-height:1.3; margin-bottom:12px;">
+        A solução que todo<br>síndico precisa conhecer.
+      </div>
+      <div style="font-size:15px; color:#ffe8de; line-height:1.7;">
+        Gerencie seu condomínio com mais agilidade, segurança e economia — tudo em um só lugar.
+      </div>
+    </div>
+
+    <!-- INTRO -->
+    <div style="padding:32px 32px 8px;">
+      <p style="font-size:15px; color:#333333; line-height:1.8; margin-bottom:16px;">
+        Prezado(a) Síndico(a),
+      </p>
+      <p style="font-size:15px; color:#444444; line-height:1.8;">
+        Sabemos que administrar um condomínio exige tempo, organização e, principalmente, contar com fornecedores confiáveis. É por isso que apresentamos a <strong style="color:#F05A22;">Zelador Web</strong> — a plataforma criada para conectar síndicos e zeladores aos melhores prestadores de serviço do mercado.
+      </p>
+    </div>
+
+    <!-- BENEFÍCIOS -->
+    <div style="padding:24px 32px 8px;">
+      <div style="font-size:13px; font-weight:700; color:#F05A22; text-transform:uppercase; letter-spacing:1px; margin-bottom:20px; border-left:4px solid #F05A22; padding-left:10px;">
+        Por que usar a Zelador Web?
+      </div>
+
+      <!-- Benefício 1 -->
+      <div style="display:flex; gap:16px; margin-bottom:18px; padding:18px; background:#fff7f4; border-radius:10px; border-left:4px solid #F05A22;">
+        <div style="background:#F05A22; border-radius:50%; width:44px; height:44px; flex-shrink:0; display:flex; align-items:center; justify-content:center;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <div style="font-size:14px; font-weight:700; color:#cc3a00; margin-bottom:5px;">Fornecedores confiáveis e avaliados</div>
+          <div style="font-size:13px; color:#555; line-height:1.6;">Acesse uma base completa de prestadores verificados, com avaliações de outros síndicos. Contrate com mais segurança e tranquilidade.</div>
+        </div>
+      </div>
+
+      <!-- Benefício 2 -->
+      <div style="display:flex; gap:16px; margin-bottom:18px; padding:18px; background:#fff7f4; border-radius:10px; border-left:4px solid #F05A22;">
+        <div style="background:#F05A22; border-radius:50%; width:44px; height:44px; flex-shrink:0; display:flex; align-items:center; justify-content:center;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="10" stroke="#fff" stroke-width="2"/>
+            <path d="M12 6v6l4 2" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div style="font-size:14px; font-weight:700; color:#cc3a00; margin-bottom:5px;">Economia de tempo na gestão</div>
+          <div style="font-size:13px; color:#555; line-height:1.6;">Encontre o fornecedor certo em poucos cliques, sem precisar buscar indicações em múltiplos lugares. Mais agilidade no seu dia a dia.</div>
+        </div>
+      </div>
+
+      <!-- Benefício 3 -->
+      <div style="display:flex; gap:16px; margin-bottom:8px; padding:18px; background:#fff7f4; border-radius:10px; border-left:4px solid #F05A22;">
+        <div style="background:#F05A22; border-radius:50%; width:44px; height:44px; flex-shrink:0; display:flex; align-items:center; justify-content:center;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="#fff"/>
+          </svg>
+        </div>
+        <div>
+          <div style="font-size:14px; font-weight:700; color:#cc3a00; margin-bottom:5px;">Redução de custos para o condomínio</div>
+          <div style="font-size:13px; color:#555; line-height:1.6;">Com mais opções disponíveis e transparência nos serviços, você tem mais poder de negociação e toma decisões mais inteligentes para o orçamento.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLOSING -->
+    <div style="padding:24px 32px 8px;">
+      <p style="font-size:15px; color:#444; line-height:1.8;">
+        Nossa plataforma foi criada pensando na realidade de quem está na linha de frente da administração condominial. <strong style="color:#F05A22;">Simples, prática e eficiente.</strong>
+      </p>
+      <p style="font-size:15px; color:#444; line-height:1.8; margin-top:12px;">
+        Gostaria de saber mais sobre como a Zelador Web pode transformar a gestão do seu condomínio?
+      </p>
+    </div>
+
+    <!-- CTA -->
+    <div style="padding:24px 32px 36px; text-align:center;">
+      <a href="LINK_DO_CONSULTOR_AQUI" style="display:inline-block; background:#F05A22; color:#ffffff; text-decoration:none; font-size:16px; font-weight:700; padding:16px 44px; border-radius:8px; letter-spacing:0.5px;">
+        Quero falar com um consultor
+      </a>
+      <div style="font-size:12px; color:#999; margin-top:10px;">Sem compromisso. Nossa equipe retorna em até 24h.</div>
+    </div>
+
+    <!-- FOOTER -->
+    <div style="background:#F05A22; padding:20px 32px; text-align:center;">
+      <div style="font-size:13px; color:#fff; font-weight:700; margin-bottom:6px;">Zelador Web</div>
+      <div style="font-size:12px; color:#ffd5c2; line-height:1.8;">
+        contato@zeladorweb.com.br &nbsp;|&nbsp; zeladorweb.com.br<br>
+        <span style="font-size:11px; color:#ffb89a;">Se não deseja receber mais e-mails, <a href="LINK_DESCADASTRO_AQUI" style="color:#ffb89a;">clique aqui</a> para descadastrar.</span>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
